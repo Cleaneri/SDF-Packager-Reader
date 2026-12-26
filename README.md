@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="sdf_file_icon.png" alt="SDF Logo" width="110" />
+<img src="app_icon.png" alt="SDF Logo" width="110" />
 
 # 📦 SDF Packager & Reader
 
